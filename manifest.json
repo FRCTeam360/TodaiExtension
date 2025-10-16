@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "TODAI - Team 360 Ranking Replacer",
+  "version": "1.0",
+  "description": "Replaces FRC Team 360 rankings with 'TODAI' on The Blue Alliance",
+  "content_scripts": [
+    {
+      "matches": ["https://www.thebluealliance.com/event/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": []
+}
